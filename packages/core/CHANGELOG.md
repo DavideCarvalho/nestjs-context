@@ -1,5 +1,11 @@
 # @dudousxd/nestjs-context
 
+## 2.1.1
+
+### Patch Changes
+
+- [#151](https://github.com/DavideCarvalho/nestjs-context/pull/151) [`9490dd9`](https://github.com/DavideCarvalho/nestjs-context/commit/9490dd9700e2da8d2101f9b97bf1745d0fab74d6) Thanks [@DavideCarvalho](https://github.com/DavideCarvalho)! - Accept `@nestjs/authentication` 1.0: the optional peer range is now `^0.1.5 || ^1.0.0` (was `>=0.1.5`). The bridge uses only `AuthenticationContext`, which 1.0 leaves unchanged.
+
 ## 2.1.0
 
 ### Minor Changes
