@@ -32,9 +32,19 @@
       "default": "./dist/index.js"
     }
   },
-  "files": ["dist/", "README.md", "CHANGELOG.md", "skills"],
+  "files": [
+    "dist/",
+    "README.md",
+    "CHANGELOG.md",
+    "skills"
+  ],
   "//sideEffects": "NOT false: tokens.ts registers process-global symbols via Symbol.for() AT IMPORT TIME — the cross-package DI token channel other ecosystem libs reference. context.ts holds the module-level singleton (AsyncLocalStorage + cross-boundary config) that non-DI entrypoints (queue/durable workers) rely on being one shared instance. A bundler told sideEffects:false could tree-shake these initializers, breaking token identity / singleton sharing. The array lists exactly those modules (src + published dist paths); pure modules (index, accessor, middleware, etc.) stay tree-shakeable. Decorator/metadata-bearing classes are reached through value imports, so they are never dropped.",
-  "sideEffects": ["**/tokens.js", "**/tokens.ts", "**/context.js", "**/context.ts"],
+  "sideEffects": [
+    "**/tokens.js",
+    "**/tokens.ts",
+    "**/context.js",
+    "**/context.ts"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "test": "vitest run --passWithNoTests",
@@ -59,16 +69,16 @@
   "devDependencies": {
     "@dudousxd/nestjs-diagnostics": "0.13.0",
     "@nestjs/authentication": "1.0.0",
-    "@nestjs/common": "12.6.3",
-    "@nestjs/core": "12.6.3",
-    "@nestjs/platform-express": "12.6.3",
-    "@nestjs/testing": "12.6.3",
+    "@nestjs/common": "12.7.1",
+    "@nestjs/core": "12.7.1",
+    "@nestjs/platform-express": "12.7.1",
+    "@nestjs/testing": "12.7.1",
     "@tanstack/intent": "0.5.7",
-    "@types/node": "24.19.2",
+    "@types/node": "26.6.12",
     "reflect-metadata": "0.2.2",
     "rxjs": "7.8.2",
-    "typescript": "5.9.3",
-    "vitest": "3.2.7"
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": ">=24"

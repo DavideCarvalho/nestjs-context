@@ -7,14 +7,34 @@
  */
 export const VERSION = '2.1.1';
 
-export { Context } from './context.js';
+export type { ContextAccessor, TenancySlot } from './accessor.js';
+export { CONTEXT_TENANCY_SLOT, contextAccessor, tenancySlot } from './accessor.js';
+export { ContextAuthenticationInterceptor } from './authentication.interceptor.js';
 export type {
-  ContextStore,
+  AuthenticationContextLike,
+  AuthenticationResultLike,
+  UserRefFrom,
+} from './authentication-bridge.js';
+export { defaultUserRefFrom } from './authentication-bridge.js';
+export {
+  type Baggage,
+  type BaggageKeyMap,
+  decodeBaggage,
+  decodeUserRef,
+  encodeBaggage,
+  encodeUserRef,
+} from './baggage.js';
+export type {
   ContextCarrier,
   ContextConfig,
   ContextEnricher,
+  ContextStore,
   UserRef,
 } from './context.js';
+export { Context } from './context.js';
+export { ContextMiddleware } from './middleware.js';
+export { ContextModule } from './module.js';
+export { ContextRunner } from './runner.js';
 export type {
   PersonalTenantInput,
   ResolvedTenancy,
@@ -29,37 +49,17 @@ export type {
   TenantSource,
 } from './tenancy.js';
 export { TenantRequiredError } from './tenancy.js';
-export {
-  type Baggage,
-  type BaggageKeyMap,
-  decodeBaggage,
-  decodeUserRef,
-  encodeBaggage,
-  encodeUserRef,
-} from './baggage.js';
-export { CONTEXT_TENANCY_SLOT, contextAccessor, tenancySlot } from './accessor.js';
-export type { ContextAccessor, TenancySlot } from './accessor.js';
-export { ContextMiddleware } from './middleware.js';
-export { ContextModule } from './module.js';
-export { ContextRunner } from './runner.js';
-export { ContextAuthenticationInterceptor } from './authentication.interceptor.js';
-export { defaultUserRefFrom } from './authentication-bridge.js';
-export type {
-  AuthenticationContextLike,
-  AuthenticationResultLike,
-  UserRefFrom,
-} from './authentication-bridge.js';
 export { CONTEXT_ACCESSOR, CONTEXT_MODULE_OPTIONS } from './tokens.js';
-export type {
-  ContextModuleAsyncOptions,
-  ContextModuleOptions,
-  ContextModuleOptionsFactory,
-  ContextRequest,
-} from './types.js';
+export type { ParsedTraceparent } from './traceparent.js';
 export {
   extractTraceparent,
   parseTraceparent,
   randomTraceId,
   toTraceparent,
 } from './traceparent.js';
-export type { ParsedTraceparent } from './traceparent.js';
+export type {
+  ContextModuleAsyncOptions,
+  ContextModuleOptions,
+  ContextModuleOptionsFactory,
+  ContextRequest,
+} from './types.js';

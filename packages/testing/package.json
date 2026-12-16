@@ -12,7 +12,13 @@
   "bugs": {
     "url": "https://github.com/DavideCarvalho/nestjs-context/issues"
   },
-  "keywords": ["nestjs", "context", "testing", "async-local-storage", "tanstack-intent"],
+  "keywords": [
+    "nestjs",
+    "context",
+    "testing",
+    "async-local-storage",
+    "tanstack-intent"
+  ],
   "author": "Davi Carvalho <davi@goflip.ai>",
   "type": "module",
   "main": "./dist/index.js",
@@ -24,7 +30,12 @@
       "default": "./dist/index.js"
     }
   },
-  "files": ["dist/", "README.md", "CHANGELOG.md", "skills"],
+  "files": [
+    "dist/",
+    "README.md",
+    "CHANGELOG.md",
+    "skills"
+  ],
   "//sideEffects": "Safe to be false: this package has NO module-level side effects — only type exports and pure function declarations (runWithContext/enterContext), which call into Context only at runtime, never at import. Enables tree-shaking for consumers. The imported @dudousxd/nestjs-context keeps its own sideEffects field, so its Symbol.for/singleton modules are still retained.",
   "sideEffects": false,
   "scripts": {
@@ -39,9 +50,9 @@
   "devDependencies": {
     "@dudousxd/nestjs-context": "workspace:*",
     "@tanstack/intent": "0.5.7",
-    "@types/node": "24.19.2",
-    "typescript": "5.9.3",
-    "vitest": "3.2.7"
+    "@types/node": "26.6.12",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": ">=24"
