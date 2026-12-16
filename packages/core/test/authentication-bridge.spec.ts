@@ -23,8 +23,8 @@ import {
   ContextModule,
   type ContextModuleOptions,
   ContextRunner,
-  type UserRef,
   defaultUserRefFrom,
+  type UserRef,
 } from '../src/index.js';
 
 interface User {

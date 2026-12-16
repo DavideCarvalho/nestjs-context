@@ -8,8 +8,13 @@ import {
   resolveBaggageKeys,
 } from './baggage.js';
 import {
+  chainOf,
+  copyTenant,
+  legacyTenant,
+  matchTenant,
   type PersonalTenantInput,
   type ResolvedTenancy,
+  resolveTenancy,
   type SetTenantOptions,
   type TenancyConfig,
   type TenantFilter,
@@ -19,14 +24,9 @@ import {
   type TenantLevel,
   type TenantRef,
   TenantRequiredError,
-  chainOf,
-  copyTenant,
-  legacyTenant,
-  matchTenant,
-  resolveTenancy,
   toTenantRef,
 } from './tenancy.js';
-import { type ParsedTraceparent, extractTraceparent, randomTraceId } from './traceparent.js';
+import { extractTraceparent, type ParsedTraceparent, randomTraceId } from './traceparent.js';
 
 /**
  * Stable reference to a principal — `{ type, id }`, never the full user object.

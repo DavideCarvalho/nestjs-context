@@ -5,9 +5,9 @@ import {
   CONTEXT_TENANCY_SLOT,
   Context,
   type ContextStore,
+  contextAccessor,
   type TenancySlot,
   TenantRequiredError,
-  contextAccessor,
   tenancySlot,
 } from '../src/index.js';
 import { canSeeRow, readTenancy, rowTenantId, tenantLabels } from './fixtures/tenancy-reader.js';
