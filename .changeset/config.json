@@ -6,6 +6,7 @@
       "repo": "DavideCarvalho/nestjs-context"
     }
   ],
+  "format": false,
   "commit": false,
   "fixed": [],
   "linked": [["@dudousxd/nestjs-context", "@dudousxd/nestjs-context-testing"]],
