@@ -1,5 +1,11 @@
 # @dudousxd/nestjs-context-testing
 
+## 2.1.2
+
+### Patch Changes
+
+- [#163](https://github.com/DavideCarvalho/nestjs-context/pull/163) [`14390cf`](https://github.com/DavideCarvalho/nestjs-context/commit/14390cfc4b79a7ddd4490e4477b3793b90fa6f3a) Thanks [@DavideCarvalho](https://github.com/DavideCarvalho)! - Refresh dependencies to their latest versions.
+
 ## 2.0.0
 
 ### Major Changes
