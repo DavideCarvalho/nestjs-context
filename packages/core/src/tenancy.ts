@@ -177,6 +177,12 @@ export function resolveTenancy(config: TenancyConfig | undefined): ResolvedTenan
   return resolved;
 }
 
+function assertText(key: string, value: unknown): void {
+  if (value !== undefined && typeof value !== 'string') {
+    throw new TypeError(`[nestjs-context] A tenant's \`${key}\` must be a string.`);
+  }
+}
+
 function toLevel(input: Omit<TenantLevel, 'id'> & { id: string | number }): TenantLevel {
   if (input === null || typeof input !== 'object') {
     throw new TypeError('[nestjs-context] A tenant must be an object with an `id` and a `kind`.');
@@ -188,11 +194,8 @@ function toLevel(input: Omit<TenantLevel, 'id'> & { id: string | number }): Tena
   if (typeof input.kind !== 'string' || input.kind === '') {
     throw new TypeError('[nestjs-context] A tenant needs a non-empty string `kind`.');
   }
-  for (const key of ['slug', 'role'] as const) {
-    if (input[key] !== undefined && typeof input[key] !== 'string') {
-      throw new TypeError(`[nestjs-context] A tenant's \`${key}\` must be a string.`);
-    }
-  }
+  assertText('slug', input.slug);
+  assertText('role', input.role);
   const level: TenantLevel = { id, kind: input.kind };
   if (input.slug !== undefined) level.slug = input.slug;
   if (input.role !== undefined) level.role = input.role;
@@ -268,32 +271,45 @@ export function matchTenant(
   kinds: string[] | undefined,
   family: string | undefined,
 ): { tenant: TenantRef; chain: TenantLevel[] } | undefined {
-  const all = primary === undefined ? [...families] : [primary, ...families];
-  const candidates =
-    family !== undefined
-      ? all.filter((ref) => ref.family === family)
-      : kinds === undefined
-        ? primary === undefined
-          ? []
-          : [primary]
-        : all;
-  for (const ref of candidates) {
-    const chain = chainOf(ref);
-    if (kinds === undefined) {
-      return { tenant: copyTenant(ref), chain };
+  if (primary !== undefined) {
+    const match = matchRef(primary, kinds, family);
+    if (match !== undefined) return match;
+  }
+  if (family === undefined && kinds === undefined) {
+    return undefined;
+  }
+  for (const ref of families) {
+    const match = matchRef(ref, kinds, family);
+    if (match !== undefined) return match;
+  }
+  return undefined;
+}
+
+/** {@link matchTenant} for one candidate. Copies levels only once it has matched. */
+function matchRef(
+  ref: TenantRef,
+  kinds: string[] | undefined,
+  family: string | undefined,
+): { tenant: TenantRef; chain: TenantLevel[] } | undefined {
+  if (family !== undefined && ref.family !== family) {
+    return undefined;
+  }
+  if (kinds === undefined) {
+    return { tenant: copyTenant(ref), chain: chainOf(ref) };
+  }
+  const levels: readonly TenantLevel[] =
+    Array.isArray(ref.chain) && ref.chain.length > 0 ? ref.chain : chainOf(ref);
+  for (let i = levels.length - 1; i >= 0; i--) {
+    const level = levels[i] as TenantLevel;
+    if (!kinds.includes(level.kind)) continue;
+    if (i === levels.length - 1) {
+      return { tenant: copyTenant(ref), chain: chainOf(ref) };
     }
-    for (let i = chain.length - 1; i >= 0; i--) {
-      const level = chain[i] as TenantLevel;
-      if (!kinds.includes(level.kind)) continue;
-      if (i === chain.length - 1) {
-        return { tenant: copyTenant(ref), chain };
-      }
-      const cut = chain.slice(0, i + 1);
-      const tenant: TenantRef = { ...level, source: ref.source };
-      if (ref.family !== undefined) tenant.family = ref.family;
-      if (cut.length > 1) tenant.chain = cut.map(levelOf);
-      return { tenant, chain: cut };
-    }
+    const chain = levels.slice(0, i + 1).map(levelOf);
+    const tenant: TenantRef = { ...levelOf(level), source: ref.source };
+    if (ref.family !== undefined) tenant.family = ref.family;
+    if (chain.length > 1) tenant.chain = chain.map(levelOf);
+    return { tenant, chain };
   }
   return undefined;
 }
