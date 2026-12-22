@@ -14,22 +14,22 @@ The last column counts calls to `crypto.randomFillSync`. Base measured against i
 
 | Case | base, CPU ns/call | branch, CPU ns/call | CPU delta | random fills per 1000 calls |
 | --- | ---: | ---: | ---: | ---: |
-| middleware, no traceparent | 1320 [1233-1714] | 158 [141-189] | -88% | 1000 -> 3.9 |
-| middleware, with traceparent | 236 [215-287] | 252 [231-304] | 7% | 0 -> 0 |
-| tenantId() | 8 [8-9] | 9 [8-11] | 11% | 0 -> 0 |
-| tenant(), flat | 22 [20-24] | 22 [20-23] | 2% | 0 -> 0 |
-| tenantFilter(), flat | 32 [30-40] | 29 [26-38] | -12% | 0 -> 0 |
-| tenantFilter(), plain tenantId | 36 [32-41] | 29 [27-34] | -18% | 0 -> 0 |
-| tenantFilter({kinds}), nested | 67 [62-72] | 54 [51-63] | -20% | 0 -> 0 |
-| requireTenant(), nested | 67 [61-82] | 61 [56-69] | -9% | 0 -> 0 |
-| tenants(), flat | 29 [27-45] | 29 [28-31] | -1% | 0 -> 0 |
-| setTenant(), nested | 71 [67-104] | 43 [42-47] | -39% | 0 -> 0 |
-| serialize(), nested | 43 [41-47] | 44 [41-48] | 3% | 0 -> 0 |
-| deserialize(), nested | 359 [327-452] | 213 [199-236] | -41% | 0 -> 0 |
-| deserialize(), plain tenantId | 155 [148-190] | 156 [147-183] | 0% | 0 -> 0 |
-| toBaggage(), default keys | 187 [177-261] | 106 [101-133] | -43% | 0 -> 0 |
-| toBaggage(), custom keys | 210 [196-298] | 117 [110-124] | -44% | 0 -> 0 |
-| fromBaggage() | 1931 [1770-2076] | 745 [697-793] | -61% | 1000 -> 3.9 |
+| middleware, no traceparent | 1343 [1226-1736] | 154 [143-171] | -89% | 1000 -> 3.9 |
+| middleware, with traceparent | 254 [201-335] | 240 [204-252] | -5% | 0 -> 0 |
+| tenantId() | 8 [8-11] | 8 [8-9] | -4% | 0 -> 0 |
+| tenant(), flat | 22 [20-27] | 23 [20-27] | 2% | 0 -> 0 |
+| tenantFilter(), flat | 35 [31-43] | 28 [27-33] | -19% | 0 -> 0 |
+| tenantFilter(), plain tenantId | 38 [34-42] | 30 [28-34] | -21% | 0 -> 0 |
+| tenantFilter({kinds}), nested | 69 [64-85] | 56 [52-74] | -19% | 0 -> 0 |
+| requireTenant(), nested | 71 [64-87] | 62 [58-70] | -13% | 0 -> 0 |
+| tenants(), flat | 34 [29-41] | 30 [28-35] | -13% | 0 -> 0 |
+| setTenant(), nested | 78 [68-103] | 47 [43-56] | -39% | 0 -> 0 |
+| serialize(), nested | 43 [41-48] | 45 [42-72] | 4% | 0 -> 0 |
+| deserialize(), nested | 364 [332-420] | 210 [206-270] | -42% | 0 -> 0 |
+| deserialize(), plain tenantId | 162 [150-178] | 158 [151-190] | -3% | 0 -> 0 |
+| toBaggage(), default keys | 182 [168-259] | 102 [98-203] | -44% | 0 -> 0 |
+| toBaggage(), custom keys | 205 [201-215] | 114 [105-147] | -45% | 0 -> 0 |
+| fromBaggage() | 1888 [1795-2073] | 753 [686-991] | -60% | 1000 -> 3.9 |
 
 ## What changed
 
