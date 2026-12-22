@@ -89,22 +89,31 @@ export function parseTraceparent(
   return { traceId, parentId: match[3] as string, flags: match[4] as string };
 }
 
-// Reused scratch buffers for id generation. `randomFillSync` overwrites every
-// byte each call and the result is stringified before returning, so reusing a
-// single buffer per size avoids a per-call Buffer allocation. Safe because these
-// are synchronous (no yield between fill and `.toString`), single-threaded JS,
-// and a worker_thread gets its own module instance / buffers.
-const traceIdScratch = Buffer.allocUnsafe(16);
-const spanIdScratch = Buffer.allocUnsafe(8);
+// Ids are cut from a pool of random bytes, the way `crypto.randomUUID` does it: the
+// call into the OS RNG costs far more than the bytes, so one call fills many ids.
+// Every byte is handed out once. Safe because this is synchronous, single-threaded
+// JS, and a worker_thread gets its own module instance / pool.
+const pool = Buffer.allocUnsafeSlow(4096);
+let poolOffset = pool.length;
+
+function randomHex(bytes: number): string {
+  if (poolOffset + bytes > pool.length) {
+    randomFillSync(pool);
+    poolOffset = 0;
+  }
+  const start = poolOffset;
+  poolOffset += bytes;
+  return pool.toString('hex', start, poolOffset);
+}
 
 /** A fresh 16-byte (32 hex char) trace-id, matching the W3C trace-id shape. */
 export function randomTraceId(): string {
-  return randomFillSync(traceIdScratch).toString('hex');
+  return randomHex(16);
 }
 
 /** A fresh 8-byte (16 hex char) span-id / parent-id, per the W3C shape. */
 function randomSpanId(): string {
-  return randomFillSync(spanIdScratch).toString('hex');
+  return randomHex(8);
 }
 
 /**

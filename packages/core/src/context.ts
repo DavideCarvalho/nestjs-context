@@ -5,6 +5,7 @@ import {
   decodeUserRef,
   encodeBaggage,
   encodeUserRef,
+  type ResolvedBaggageKeys,
   resolveBaggageKeys,
 } from './baggage.js';
 import {
@@ -168,6 +169,40 @@ export interface ContextConfig {
  * carrier/serialize/deserialize never bleeds into another. See DESIGN §4.1.
  */
 let config: ContextConfig = {};
+
+const DEFAULT_BAGGAGE_KEYS = resolveBaggageKeys(undefined);
+
+/** The baggage keys in force. Only a custom map is resolved per call. */
+function baggageKeys(): ResolvedBaggageKeys {
+  return config.baggage === undefined ? DEFAULT_BAGGAGE_KEYS : resolveBaggageKeys(config.baggage);
+}
+
+/**
+ * Whether {@link Context.toBaggage} may write the header in field order. Two fields on
+ * one key, or a key an object would reorder or refuse (`'1'`, `'__proto__'`), go through
+ * the generic {@link encodeBaggage} instead, which keeps their long-standing output.
+ */
+function hasPlainKeys(keys: ResolvedBaggageKeys): boolean {
+  if (keys === DEFAULT_BAGGAGE_KEYS) {
+    return true;
+  }
+  const { tenantId, tenantKind, userRef } = keys;
+  return (
+    isPlainKey(tenantId) &&
+    isPlainKey(tenantKind) &&
+    isPlainKey(userRef) &&
+    (tenantId === false || (tenantId !== tenantKind && tenantId !== userRef)) &&
+    (tenantKind === false || tenantKind !== userRef)
+  );
+}
+
+function isPlainKey(key: string | false): boolean {
+  if (key === false) {
+    return true;
+  }
+  const first = key.charCodeAt(0);
+  return !(first >= 48 && first <= 57) && key !== '__proto__';
+}
 
 /** {@link ContextConfig.tenancy} with defaults applied. */
 let tenancy: ResolvedTenancy = resolveTenancy(undefined);
@@ -441,9 +476,12 @@ function fromCarrier(carrier: ContextCarrier): ContextStore {
   if (carrier.tenantId !== undefined) {
     store.tenantId = carrier.tenantId;
   }
+  // `carriedTenant` already normalized the ref, so this only settles it against
+  // `tenantId` (which wins), as `syncTenantFields` would.
   const tenant = carriedTenant(carrier);
-  if (tenant !== undefined) {
+  if (tenant !== undefined && (store.tenantId === undefined || store.tenantId === tenant.id)) {
     store.tenant = tenant;
+    store.tenantId = tenant.id;
   }
   if (Array.isArray(carrier.tenantFamilies)) {
     store.tenantFamilies = carrier.tenantFamilies.map(
@@ -456,7 +494,8 @@ function fromCarrier(carrier: ContextCarrier): ContextStore {
   if (carrier.userRef !== undefined) {
     store.userRef = carrier.userRef;
   }
-  return syncTenantFields(ensureTraceId(store));
+  syncFamilies(store);
+  return ensureTraceId(store);
 }
 
 function defaultSerialize(store: ContextStore): ContextCarrier {
@@ -945,12 +984,26 @@ export const Context = {
     if (!store) {
       return undefined;
     }
-    const keys = resolveBaggageKeys(config.baggage);
+    const keys = baggageKeys();
+    const tenant = storedTenant(store);
+    const tenantId = store.tenantId ?? tenant?.id;
+    if (hasPlainKeys(keys)) {
+      let direct = '';
+      if (keys.tenantId !== false && tenantId !== undefined) {
+        direct = `${keys.tenantId}=${encodeURIComponent(tenantId)}`;
+        if (tenancy.enabled && keys.tenantKind !== false && tenant?.kind !== undefined) {
+          direct += `,${keys.tenantKind}=${encodeURIComponent(tenant.kind)}`;
+        }
+      }
+      if (keys.userRef !== false && store.userRef !== undefined) {
+        const user = `${keys.userRef}=${encodeURIComponent(encodeUserRef(store.userRef))}`;
+        direct = direct === '' ? user : `${direct},${user}`;
+      }
+      return direct === '' ? undefined : direct;
+    }
     const entries: Record<string, string> = {};
-    const tenantId = store.tenantId ?? storedTenant(store)?.id;
     if (keys.tenantId !== false && tenantId !== undefined) {
       entries[keys.tenantId] = tenantId;
-      const tenant = storedTenant(store);
       if (tenancy.enabled && keys.tenantKind !== false && tenant !== undefined) {
         entries[keys.tenantKind] = tenant.kind;
       }
@@ -976,7 +1029,7 @@ export const Context = {
     fn: () => T,
     opts?: { traceparent?: string },
   ): T {
-    const keys = resolveBaggageKeys(config.baggage);
+    const keys = baggageKeys();
     const decoded = decodeBaggage(header);
 
     const traceId =

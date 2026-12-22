@@ -79,6 +79,9 @@ export function decodeBaggage(header: string | string[] | undefined): Baggage {
 
 /** `decodeURIComponent` that never throws — returns the raw value on failure. */
 function safeDecode(value: string): string {
+  if (!value.includes('%')) {
+    return value;
+  }
   try {
     return decodeURIComponent(value);
   } catch {
