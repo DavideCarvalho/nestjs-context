@@ -5,7 +5,7 @@
  * that script ships a build reporting the previous version, and nothing here
  * fails when it does.
  */
-export const VERSION = '2.1.2';
+export const VERSION = '2.1.3';
 
 export type { ContextAccessor, TenancySlot } from './accessor.js';
 export { CONTEXT_TENANCY_SLOT, contextAccessor, tenancySlot } from './accessor.js';

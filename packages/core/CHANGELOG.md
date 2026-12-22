@@ -1,5 +1,11 @@
 # @dudousxd/nestjs-context
 
+## 2.1.3
+
+### Patch Changes
+
+- [#172](https://github.com/DavideCarvalho/nestjs-context/pull/172) [`e03ea9f`](https://github.com/DavideCarvalho/nestjs-context/commit/e03ea9f4e299039e31845ab5a0c533fedac0a0b1) Thanks [@DavideCarvalho](https://github.com/DavideCarvalho)! - Cheaper hot paths, with no behavior change. A request that arrives without a `traceparent` no longer makes one call into the OS random generator for its trace id: ids are cut from a pool of random bytes. `tenantFilter`, `requireTenant`, `setTenant`, `Context.deserialize` and the baggage helpers copy and validate the tenant fewer times.
+
 ## 2.1.2
 
 ### Patch Changes
