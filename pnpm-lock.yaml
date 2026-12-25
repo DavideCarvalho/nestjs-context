@@ -45,8 +45,8 @@ importers:
         specifier: 0.13.0
         version: 0.13.0(@nestjs/common@12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.4)(reflect-metadata@0.2.2)
       '@nestjs/authentication':
-        specifier: 1.0.0
-        version: 1.0.0(@nestjs/common@12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.4)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: 1.1.0
+        version: 1.1.0(@nestjs/common@12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.4)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/common':
         specifier: 12.7.4
         version: 12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2)
@@ -468,8 +468,8 @@ packages:
     resolution: {integrity: sha512-6QEf6yqFbETdwGITKq57aYoPfX/3K8XFNwsAlx0C1M7o8cb79sv1M3w+tWuWvIcSbNqrLF7OD7YpZMVVz335hQ==}
     engines: {node: '>=20.0.0'}
 
-  '@nestjs/authentication@1.0.0':
-    resolution: {integrity: sha512-OeS8h+3elBMsLpAZ/io/J4cN7bkgAvjbkIQ+nuaLcx03ahzlSnT1Y8M3fMhqOUsGuXe8HoLEcrDd0JzhCKzrkA==}
+  '@nestjs/authentication@1.1.0':
+    resolution: {integrity: sha512-CXtZF7VA0MbQDsApG/EYKaAJyDMutWTm0xgslxrIjuS8eKoehX4hhkqKuQ8f4SrZipvI21DcmKR/K2icfytVTg==}
     engines: {node: '>=20.19.0'}
     peerDependencies:
       '@nestjs/common': ^12.0.0
@@ -2111,7 +2111,7 @@ snapshots:
       tinyglobby: 0.2.17
       yaml: 2.9.1
 
-  '@nestjs/authentication@1.0.0(@nestjs/common@12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.4)(reflect-metadata@0.2.2)(rxjs@7.8.2)':
+  '@nestjs/authentication@1.1.0(@nestjs/common@12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.4)(reflect-metadata@0.2.2)(rxjs@7.8.2)':
     dependencies:
       '@nestjs/common': 12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core': 12.7.4(@nestjs/common@12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.4)(reflect-metadata@0.2.2)(rxjs@7.8.2)
