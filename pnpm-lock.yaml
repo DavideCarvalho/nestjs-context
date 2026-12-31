@@ -12,8 +12,8 @@ importers:
         specifier: 0.18.6
         version: 0.18.6
       '@biomejs/biome':
-        specifier: 2.6.11
-        version: 2.6.11
+        specifier: 2.6.12
+        version: 2.6.12
       '@changesets/changelog-github':
         specifier: 2.0.1
         version: 2.0.1
@@ -27,8 +27,8 @@ importers:
         specifier: 0.3.25
         version: 0.3.25
       turbo:
-        specifier: 2.11.17
-        version: 2.11.17
+        specifier: 2.11.18
+        version: 2.11.18
       typescript:
         specifier: 7.1.2
         version: 7.1.2
@@ -42,23 +42,23 @@ importers:
   packages/core:
     devDependencies:
       '@dudousxd/nestjs-diagnostics':
-        specifier: 0.13.0
-        version: 0.13.0(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6)(reflect-metadata@0.2.2)
+        specifier: 1.0.1
+        version: 1.0.1(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.8.0)(reflect-metadata@0.2.2)
       '@nestjs/authentication':
         specifier: 1.1.0
-        version: 1.1.0(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        version: 1.1.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.8.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/common':
-        specifier: 12.7.6
-        version: 12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: 12.8.0
+        version: 12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core':
-        specifier: 12.7.6
-        version: 12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.6)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: 12.8.0
+        version: 12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.8.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/platform-express':
-        specifier: 12.7.6
-        version: 12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6)(rxjs@7.8.2)
+        specifier: 12.8.0
+        version: 12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.8.0)(rxjs@7.8.2)
       '@nestjs/testing':
-        specifier: 12.7.6
-        version: 12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6)(@nestjs/platform-express@12.7.6)
+        specifier: 12.8.0
+        version: 12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.8.0)(@nestjs/platform-express@12.8.0)
       '@tanstack/intent':
         specifier: 0.5.7
         version: 0.5.7
@@ -110,67 +110,67 @@ packages:
     resolution: {integrity: sha512-9ytjzGwxjm9Uz7I9avfbt5vlQt6uk9uRRESzJjqrznl6WKvI6dwYTo+vJ3U02Wrq/mR3iql/PzhvHhKdJIAjDQ==}
     engines: {node: '>=20'}
 
-  '@biomejs/biome@2.6.11':
-    resolution: {integrity: sha512-wq+B0OXvf8+cCQZmkkxA86PGQnzoDnfi5H3fKGMxVSR01eM9ujMHddkTbxGjt1uiUey/H7R6+7NJo7Z6HMY3uA==}
+  '@biomejs/biome@2.6.12':
+    resolution: {integrity: sha512-gOBoblH1yDwGDBlg0uk8lc+Gwynfcj38FzUljRRR+6bG8m+ehK+FjRf3NbrcwRR90v3/4lBs09/Whmfzx+viRA==}
     engines: {node: '>=14.21.3'}
     hasBin: true
 
-  '@biomejs/cli-android-arm64@2.6.11':
-    resolution: {integrity: sha512-Mp37LwQa5Hsx3IllHPxMyLniQVJPeFHkQwdBcALlVdZwvuyCNEnHp/fo+Lr1rngQX61FAvnOPUilGdVvYiOWRg==}
+  '@biomejs/cli-android-arm64@2.6.12':
+    resolution: {integrity: sha512-IomsLUHUkuYpYpouD7AYqECfCM46xsyXemo7xjkd5C+zlcSJvjIPPa0wzzGfTfmCBUiC+rKuW9sXYn0Vfk8tpw==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [android]
 
-  '@biomejs/cli-android-x64@2.6.11':
-    resolution: {integrity: sha512-pNHE2s9meCYIwWKnr0fHFk8ulX9VnViLSaU9xNORk/X9v1ix5EUm70OVok835gUpHQzsWpitRaq5+mul4J1Yew==}
+  '@biomejs/cli-android-x64@2.6.12':
+    resolution: {integrity: sha512-z28SizvS6u+HPCfK/S+3nTGYFyOiGxIopQfJpEJ3aoVqeGNxeFr5pT1lW7BVVMtLNa0z7ksjcee+n75V/rvg+A==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [android]
 
-  '@biomejs/cli-darwin-arm64@2.6.11':
-    resolution: {integrity: sha512-KV5LzZDTg3ti8L8nWimjpZpPqBLAnJAH5bRJoBJV7NxIsXWqO1c9/eyI69xNwykuyquo1s/7I/6AY1FjY/BiuQ==}
+  '@biomejs/cli-darwin-arm64@2.6.12':
+    resolution: {integrity: sha512-vr6zQkC+ZFPbKWaoO4PKNPy/mW/zRT+OoEj4GiZhWuRQqZKECen+VY9RVeWYl6gTkiuOIQFsrjOA1M9jtimF9A==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [darwin]
 
-  '@biomejs/cli-darwin-x64@2.6.11':
-    resolution: {integrity: sha512-Q0WT/oGzn8DOHqdR+mVwkoiFUSHJRYdArczwmJI8Jlegb3wKXGUBUyhggCsIrAaTEGwCd58K5lKiuWJPicyHEw==}
+  '@biomejs/cli-darwin-x64@2.6.12':
+    resolution: {integrity: sha512-+BJVm/dCeYKnWnlsnM1NKt1Gaix31R3NN9BP9T9gTIxJe81nLmeqmtRoaD2EVdcUzmf24y5HltNxStKZA+KUGQ==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [darwin]
 
-  '@biomejs/cli-linux-arm64-musl@2.6.11':
-    resolution: {integrity: sha512-baKZkRaI7Rpg/5MD4lUtN9hHWA7Zyt76c87Tz8MdYzf4xCmfKMXMD6N0yeMUIbbP90CuRArveB9FhfUFJMV5Ag==}
+  '@biomejs/cli-linux-arm64-musl@2.6.12':
+    resolution: {integrity: sha512-Bb+f8G090Id/nwU0JZ5wim/B5yvc8WneKrvKuSkHhBjohMhPPLB470HkcZFXMVUHo9+wDafyCwA7JdARsNTkqQ==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [linux]
 
-  '@biomejs/cli-linux-arm64@2.6.11':
-    resolution: {integrity: sha512-0h0khHq1AE5tKHYcDxAE215LAv81pb6ZIvvep6/lzt8oQQIW7VBJ0zdE+JtWUCvEQat+KlOewpdZ+zOgtGMojg==}
+  '@biomejs/cli-linux-arm64@2.6.12':
+    resolution: {integrity: sha512-svID4XcOK/+/UHp6g0zdxoomMs2lNKFBVq3/92w95FGUV3AWfcA6Oi/Rl8pqT6h0kUPFqlZTtd/oSlyXQIuIBQ==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [linux]
 
-  '@biomejs/cli-linux-x64-musl@2.6.11':
-    resolution: {integrity: sha512-bSmJtJWHhdKKpw8sxhPZgHLOeLlcAtC6uXsfUQ+8qLxHwE3zTHYBG766JAvMMkc+MxEa6I5wt9tT2oCWmHUbtA==}
+  '@biomejs/cli-linux-x64-musl@2.6.12':
+    resolution: {integrity: sha512-VJfiN8dhl4X3OIqFPEArb4mDpZIkXZIQ87QuldjNgECPm7qJBYTpWxzGKHK+e5dTEYf7VxMgObzASAUZiQK2DA==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [linux]
 
-  '@biomejs/cli-linux-x64@2.6.11':
-    resolution: {integrity: sha512-iibg22h3K7L8/QyoKbw+aVR3t4Is/k/n0Ak2Bu+kxqlVhKvhrk10DZkvyAP6xxN7XJXtJi0fG2KPgG8bmsVwmw==}
+  '@biomejs/cli-linux-x64@2.6.12':
+    resolution: {integrity: sha512-EcrU1ZkYOeGu6lzA5SGqtb2VwJlU3oYg9s5e5X8stKwcPO6KnOT4pZnMAxq6T9iTUbOgT1v5TG2jLjKkM3dTAg==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [linux]
 
-  '@biomejs/cli-win32-arm64@2.6.11':
-    resolution: {integrity: sha512-Ihg71B52msrK8ioEQFGtnlRl5h0UFqaJCyJ/sbfzm2WgKVyg9oLQjHvDkKIhy+2okRWhwpWxwi485PbhO5wh0g==}
+  '@biomejs/cli-win32-arm64@2.6.12':
+    resolution: {integrity: sha512-1vENcqyuHk6T7BhHofv5WwEjqJe4l2GFYEsSuWdLPqeliWMuS4/DLJ7tE759KlVukKcX9W1+u22Wngfr/7w5lQ==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [win32]
 
-  '@biomejs/cli-win32-x64@2.6.11':
-    resolution: {integrity: sha512-437Nx3EftvyX0c6HwOPmtehmgjLR5sROsNEilp7sb+6rUmYPTjItsC6AG+Cuhp/xbgi0deMQ9+lyo1CKvxwHJQ==}
+  '@biomejs/cli-win32-x64@2.6.12':
+    resolution: {integrity: sha512-qhKrlRlhBo0gnkcWEgewBMBnq9Czv79vZvywR6PtVPO72KLdLF5pjsL+tOSSxXeCtHCCjObsEg+RLjF3L33sNw==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [win32]
@@ -259,13 +259,13 @@ packages:
     resolution: {integrity: sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==}
     engines: {node: '>=0.1.90'}
 
-  '@dudousxd/nestjs-diagnostics@0.13.0':
-    resolution: {integrity: sha512-sW3qRmS3IdCPVWo0yelD2LZGFXwq8xq6mdcNv9CpHWfl4CIP87b181iw7nlqrdAP5+KXDtlWzQxs3/mT6Ek8/A==}
+  '@dudousxd/nestjs-diagnostics@1.0.1':
+    resolution: {integrity: sha512-vuftoRF5gkG82gePzseXXmuRuBWtDRIMylLwzqpwHXnIJe7VL/YFpmjoKIG5O7tq8Dszxf1fkRadyMz9gEygJg==}
     engines: {node: '>=24'}
     peerDependencies:
       '@nestjs/common': ^10 || ^11 || ^12
       '@nestjs/core': ^10 || ^11 || ^12
-      bullmq: ^5
+      bullmq: ^5 || ^6.0.0
       reflect-metadata: ^0.2
     peerDependenciesMeta:
       '@nestjs/common':
@@ -484,8 +484,8 @@ packages:
       '@nestjs/websockets':
         optional: true
 
-  '@nestjs/common@12.7.6':
-    resolution: {integrity: sha512-axI2hJGeunoKLQl4NA2edD95sVsWueJF24IrWbXSzJ0qT96sAW/x3qutxds6DXDiQad/AKdRUg+QM+QAmgqIVw==}
+  '@nestjs/common@12.8.0':
+    resolution: {integrity: sha512-YeuIzOVgo/hGiKdNXlPZErrinLpl+1DKhGaEbqfWtCDfau8ytPsvXHfG9kYnIE5yLXoIcAJ6QlWC0D1Ucqyyiw==}
     peerDependencies:
       class-transformer: '>=0.4.1'
       class-validator: '>=0.13.2'
@@ -497,8 +497,8 @@ packages:
       class-validator:
         optional: true
 
-  '@nestjs/core@12.7.6':
-    resolution: {integrity: sha512-m3Qi5Gmfp9fean2IuhSUHeemxPpYpmcrmRIXF3LYRpCMynFaWytJVhuIAJHrp68FswR2eQLPx0za619s391zgg==}
+  '@nestjs/core@12.8.0':
+    resolution: {integrity: sha512-e4A9diywewoML34CYvAsZgRK4sJsA2pd7OOT1rGUFan1r8Ixpzpcbsn4JeBRfaunGHF06IfYzh2JkBTdwEDtyg==}
     engines: {node: '>= 20'}
     peerDependencies:
       '@nestjs/common': ^12.0.0
@@ -515,15 +515,15 @@ packages:
       '@nestjs/websockets':
         optional: true
 
-  '@nestjs/platform-express@12.7.6':
-    resolution: {integrity: sha512-L7Q7sqzJQFUhOlArRkoW46T4Eqk+JZmN3S4Qj9Lca/d+16e8jNIWhIx0+NgypY6dGd76jkoRac6QLYsawCaReA==}
+  '@nestjs/platform-express@12.8.0':
+    resolution: {integrity: sha512-QnCfmhfjcAtXpMg8cov9qoqKv8uyVyFbKhoLlf2olyOvetCPnxzRtzl3LMIO27LM0zly6dd48AtKZ6tJ7P6e3Q==}
     peerDependencies:
       '@nestjs/common': ^12.0.0
       '@nestjs/core': ^12.0.0
       rxjs: ^7.1.0
 
-  '@nestjs/testing@12.7.6':
-    resolution: {integrity: sha512-Ljim5odS1Qbe2f51oFOn/RHPqvBg8Y2LTcqS8589sS+MrrJA8Svb8MwvdTWyDBqiXQdfQOAvMYbkAr8CHjiBGg==}
+  '@nestjs/testing@12.8.0':
+    resolution: {integrity: sha512-hbDS2qWglzgnKtR2Pa/EPZGn+EXL5cUKsryADqv/NARf2uXMe56JAa6ahf8NK+vBb5eoyh3t08lJgoFtYbg+Mw==}
     peerDependencies:
       '@nestjs/common': ^12.0.0
       '@nestjs/core': ^12.0.0
@@ -791,33 +791,33 @@ packages:
   '@tokenizer/token@0.3.0':
     resolution: {integrity: sha512-OvjF+z51L3ov0OyAU0duzsYuvO01PH7x4t6DJx+guahgTnBHkhJdG7soQeTSFLWN3efnHyibZ4Z8l2EuWwJN3A==}
 
-  '@turbo/darwin-64@2.11.17':
-    resolution: {integrity: sha512-MpAFeWLH3DSXtT/N47Ix8LceqMuFXiPc9PBkRSu7vcx+0rUcQwzWP0SOfhxeceKxcoyT15H4LTxKb8JCwtrE8Q==}
+  '@turbo/darwin-64@2.11.18':
+    resolution: {integrity: sha512-BiZA5zR5CTvaRsRb0KsIVNKrAyGffCv6x041VPmv3daolZ0sSfndlm6L2Mcp/nvsmum+JxXjog7C77w+6n18Gw==}
     cpu: [x64]
     os: [darwin]
 
-  '@turbo/darwin-arm64@2.11.17':
-    resolution: {integrity: sha512-vlLEfRblrxKhhe+V2GjogzaLK0r1KmHljcnll+ZPtfJ8Ywt9RANhey1i7P6wFgxU30My0MBW2Ud+aYiyXe0Gig==}
+  '@turbo/darwin-arm64@2.11.18':
+    resolution: {integrity: sha512-Q/SFpoQmTu2RCuGUZPcmm/5iH58U/0yypf6/vHfKsDsuremwI4PaQCBxjZVqZ7rLt+U3mEg5PG1HkYuxWDBT7A==}
     cpu: [arm64]
     os: [darwin]
 
-  '@turbo/linux-64@2.11.17':
-    resolution: {integrity: sha512-5mMPoTqd0t/ysG/C8MwVzGtYvEd6D5X7TfUfLho7sgHwVkpo4qZCuK2xvkpA03dr54yVSDS0PDqdiR8eDylEaA==}
+  '@turbo/linux-64@2.11.18':
+    resolution: {integrity: sha512-/YdwQgGjJSLXFGxVPfk74sf1U/lClmDv3xuNIZHDkXFhcZqkYLjTgxvr8zKERRw/cPInoCm5w5Dx7Ec4ap+5lA==}
     cpu: [x64]
     os: [android, linux]
 
-  '@turbo/linux-arm64@2.11.17':
-    resolution: {integrity: sha512-Zn6KWvQHJXdhionK/dshA7AQSdu6x/vwpG2COXWJo6za3b93bHVYJnHilKbGtTuom+X1qMtmyySC2iLnKtW/Lw==}
+  '@turbo/linux-arm64@2.11.18':
+    resolution: {integrity: sha512-c55CKNoKiQ++gsQvO6Dh2MjJ9mCR5DK2bI3QLlkfoiygndlbFYQn0Q6w3cQ8zpqCxcMFPDXKFdYOSHHA4D1ZHg==}
     cpu: [arm64]
     os: [android, linux]
 
-  '@turbo/windows-64@2.11.17':
-    resolution: {integrity: sha512-KMDGd+pWezbzjY8u7ThpDTUdAjMq0joj+SlfjgFCiMTf0vuQgvFE1YEd4vQydeHWYao7MZrvYIf2fJMrkA9IUw==}
+  '@turbo/windows-64@2.11.18':
+    resolution: {integrity: sha512-S+hbYjCEpziPeUnavfa7qejpa9FUBErrk1KIPhH1oTN8v72aCJlPToHGXNpiJhD3zcaPpeGjxIQGBR27R/wcDw==}
     cpu: [x64]
     os: [win32]
 
-  '@turbo/windows-arm64@2.11.17':
-    resolution: {integrity: sha512-5/uqWt1QcGV9uMcIhAwVmr3iN4KiQNV6a16+MgXjl77Qqcg+guwerDfwvWoJ6vqEIz3oY6srD+NLbUWSNcGScQ==}
+  '@turbo/windows-arm64@2.11.18':
+    resolution: {integrity: sha512-p5/EvTfwxpdcD3ot0/cAK7DFFiopUFoUH6QcZm8JqsFuJ6oB1xNTSM84apljK0A2LrdimvjS3SCb7AHGy1R4IA==}
     cpu: [arm64]
     os: [win32]
 
@@ -1295,10 +1295,6 @@ packages:
   launch-editor@2.14.2:
     resolution: {integrity: sha512-NHJEb30MGBCkmZXLZwz25t37QR4aY03ZzPYUJXOJaOa92uWwExI9SBQUuIznBYc1xkD7cJNGX7oc3Nl3sq2kQQ==}
 
-  load-esm@1.0.3:
-    resolution: {integrity: sha512-v5xlu8eHD1+6r8EHTg6hfmO97LN8ugKtiXcy5e6oN72iD2r6u0RPfLl6fxM+7Wnh2ZRq15o0russMst44WauPA==}
-    engines: {node: '>=13.2.0'}
-
   load-tsconfig@0.2.5:
     resolution: {integrity: sha512-IXO6OCs9yg8tMKzfPZ1YmheJbZCiEsnBdcB03l0OcfK9prKnJb96siuHCr5Fl37/yo9DnKU+TLpxzTUspw9shg==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
@@ -1585,8 +1581,8 @@ packages:
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
-  turbo@2.11.17:
-    resolution: {integrity: sha512-ISA2d/v3zKaj1OCzV+KX6kAzjU44x0+1p6YrP+NYWzxm7L4CoXwxFAJhzpWEsMmTwOs8bFiV8ms8olpu8QTY0w==}
+  turbo@2.11.18:
+    resolution: {integrity: sha512-5TQbihhOQGZQDBHqXR082w27+IwgoNSnC2Xg0+FMIS7vIoMVbLSbw1idmBh4jyquCXh1c027yBfUNwNsEocBVA==}
     hasBin: true
 
   type-is@1.6.18:
@@ -1814,47 +1810,47 @@ snapshots:
       typescript: 5.6.1-rc
       validate-npm-package-name: 5.0.1
 
-  '@biomejs/biome@2.6.11':
+  '@biomejs/biome@2.6.12':
     optionalDependencies:
-      '@biomejs/cli-android-arm64': 2.6.11
-      '@biomejs/cli-android-x64': 2.6.11
-      '@biomejs/cli-darwin-arm64': 2.6.11
-      '@biomejs/cli-darwin-x64': 2.6.11
-      '@biomejs/cli-linux-arm64': 2.6.11
-      '@biomejs/cli-linux-arm64-musl': 2.6.11
-      '@biomejs/cli-linux-x64': 2.6.11
-      '@biomejs/cli-linux-x64-musl': 2.6.11
-      '@biomejs/cli-win32-arm64': 2.6.11
-      '@biomejs/cli-win32-x64': 2.6.11
+      '@biomejs/cli-android-arm64': 2.6.12
+      '@biomejs/cli-android-x64': 2.6.12
+      '@biomejs/cli-darwin-arm64': 2.6.12
+      '@biomejs/cli-darwin-x64': 2.6.12
+      '@biomejs/cli-linux-arm64': 2.6.12
+      '@biomejs/cli-linux-arm64-musl': 2.6.12
+      '@biomejs/cli-linux-x64': 2.6.12
+      '@biomejs/cli-linux-x64-musl': 2.6.12
+      '@biomejs/cli-win32-arm64': 2.6.12
+      '@biomejs/cli-win32-x64': 2.6.12
 
-  '@biomejs/cli-android-arm64@2.6.11':
+  '@biomejs/cli-android-arm64@2.6.12':
     optional: true
 
-  '@biomejs/cli-android-x64@2.6.11':
+  '@biomejs/cli-android-x64@2.6.12':
     optional: true
 
-  '@biomejs/cli-darwin-arm64@2.6.11':
+  '@biomejs/cli-darwin-arm64@2.6.12':
     optional: true
 
-  '@biomejs/cli-darwin-x64@2.6.11':
+  '@biomejs/cli-darwin-x64@2.6.12':
     optional: true
 
-  '@biomejs/cli-linux-arm64-musl@2.6.11':
+  '@biomejs/cli-linux-arm64-musl@2.6.12':
     optional: true
 
-  '@biomejs/cli-linux-arm64@2.6.11':
+  '@biomejs/cli-linux-arm64@2.6.12':
     optional: true
 
-  '@biomejs/cli-linux-x64-musl@2.6.11':
+  '@biomejs/cli-linux-x64-musl@2.6.12':
     optional: true
 
-  '@biomejs/cli-linux-x64@2.6.11':
+  '@biomejs/cli-linux-x64@2.6.12':
     optional: true
 
-  '@biomejs/cli-win32-arm64@2.6.11':
+  '@biomejs/cli-win32-arm64@2.6.12':
     optional: true
 
-  '@biomejs/cli-win32-x64@2.6.11':
+  '@biomejs/cli-win32-x64@2.6.12':
     optional: true
 
   '@borewit/text-codec@0.2.3': {}
@@ -1989,10 +1985,10 @@ snapshots:
   '@colors/colors@1.5.0':
     optional: true
 
-  '@dudousxd/nestjs-diagnostics@0.13.0(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6)(reflect-metadata@0.2.2)':
+  '@dudousxd/nestjs-diagnostics@1.0.1(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.8.0)(reflect-metadata@0.2.2)':
     optionalDependencies:
-      '@nestjs/common': 12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)
-      '@nestjs/core': 12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.6)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/common': 12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/core': 12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.8.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       reflect-metadata: 0.2.2
 
   '@esbuild/aix-ppc64@0.27.7':
@@ -2111,19 +2107,18 @@ snapshots:
       tinyglobby: 0.2.17
       yaml: 2.9.1
 
-  '@nestjs/authentication@1.1.0(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6)(reflect-metadata@0.2.2)(rxjs@7.8.2)':
+  '@nestjs/authentication@1.1.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.8.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)':
     dependencies:
-      '@nestjs/common': 12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)
-      '@nestjs/core': 12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.6)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/common': 12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/core': 12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.8.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       reflect-metadata: 0.2.2
       rxjs: 7.8.2
 
-  '@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)':
+  '@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)':
     dependencies:
       '@standard-schema/spec': 1.1.0
       file-type: 22.3.0
       iterare: 1.2.1
-      load-esm: 1.0.3
       reflect-metadata: 0.2.2
       rxjs: 7.8.2
       tslib: 2.9.1
@@ -2131,9 +2126,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@nestjs/core@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.6)(reflect-metadata@0.2.2)(rxjs@7.8.2)':
+  '@nestjs/core@12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.8.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)':
     dependencies:
-      '@nestjs/common': 12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/common': 12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@standard-schema/spec': 1.1.0
       fast-safe-stringify: 2.1.1
       iterare: 1.2.1
@@ -2143,12 +2138,12 @@ snapshots:
       tslib: 2.9.1
       uid: 2.0.2
     optionalDependencies:
-      '@nestjs/platform-express': 12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6)(rxjs@7.8.2)
+      '@nestjs/platform-express': 12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.8.0)(rxjs@7.8.2)
 
-  '@nestjs/platform-express@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6)(rxjs@7.8.2)':
+  '@nestjs/platform-express@12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.8.0)(rxjs@7.8.2)':
     dependencies:
-      '@nestjs/common': 12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)
-      '@nestjs/core': 12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.6)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/common': 12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/core': 12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.8.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       cors: 2.8.6
       express: 5.3.0
       multer: 2.5.0
@@ -2158,13 +2153,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@nestjs/testing@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6)(@nestjs/platform-express@12.7.6)':
+  '@nestjs/testing@12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.8.0)(@nestjs/platform-express@12.8.0)':
     dependencies:
-      '@nestjs/common': 12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)
-      '@nestjs/core': 12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.6)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/common': 12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/core': 12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.8.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       tslib: 2.9.1
     optionalDependencies:
-      '@nestjs/platform-express': 12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6)(rxjs@7.8.2)
+      '@nestjs/platform-express': 12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.8.0)(rxjs@7.8.2)
 
   '@pnpm/deps.graph-sequencer@1100.0.1': {}
 
@@ -2336,22 +2331,22 @@ snapshots:
 
   '@tokenizer/token@0.3.0': {}
 
-  '@turbo/darwin-64@2.11.17':
+  '@turbo/darwin-64@2.11.18':
     optional: true
 
-  '@turbo/darwin-arm64@2.11.17':
+  '@turbo/darwin-arm64@2.11.18':
     optional: true
 
-  '@turbo/linux-64@2.11.17':
+  '@turbo/linux-64@2.11.18':
     optional: true
 
-  '@turbo/linux-arm64@2.11.17':
+  '@turbo/linux-arm64@2.11.18':
     optional: true
 
-  '@turbo/windows-64@2.11.17':
+  '@turbo/windows-64@2.11.18':
     optional: true
 
-  '@turbo/windows-arm64@2.11.17':
+  '@turbo/windows-arm64@2.11.18':
     optional: true
 
   '@types/chai@5.2.3':
@@ -2777,8 +2772,6 @@ snapshots:
       picocolors: 1.1.1
       shell-quote: 1.12.0
 
-  load-esm@1.0.3: {}
-
   load-tsconfig@0.2.5: {}
 
   lru-cache@11.6.0: {}
@@ -3092,14 +3085,14 @@ snapshots:
 
   tslib@2.9.1: {}
 
-  turbo@2.11.17:
+  turbo@2.11.18:
     optionalDependencies:
-      '@turbo/darwin-64': 2.11.17
-      '@turbo/darwin-arm64': 2.11.17
-      '@turbo/linux-64': 2.11.17
-      '@turbo/linux-arm64': 2.11.17
-      '@turbo/windows-64': 2.11.17
-      '@turbo/windows-arm64': 2.11.17
+      '@turbo/darwin-64': 2.11.18
+      '@turbo/darwin-arm64': 2.11.18
+      '@turbo/linux-64': 2.11.18
+      '@turbo/linux-arm64': 2.11.18
+      '@turbo/windows-64': 2.11.18
+      '@turbo/windows-arm64': 2.11.18
 
   type-is@1.6.18:
     dependencies:
